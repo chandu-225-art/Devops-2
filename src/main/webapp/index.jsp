@@ -1,6 +1,10 @@
+<!DOCTYPE html>
 <html>
+<head>
+  <title>My Web Page</title>
+</head>
 <body>
-<h2><%= "Hello World!" %></h2>
-<h3>Hello</h3>
+  <h1>Hello, World!</h1>
+  <p>This is my first web page.</p>
 </body>
 </html>
